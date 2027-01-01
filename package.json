@@ -1,0 +1,15 @@
+{
+  "name": "dailyorderz-zapier",
+  "version": "1.0.0",
+  "description": "Zapier integration for DailyOrderz Merchant MCP — automate orders, healthy meal subscriptions, B2B supplies, inventory, coupons, reservations, reviews, and reports across 117 strictly tenant-isolated tools.",
+  "main": "index.js",
+  "scripts": {
+    "test": "node -e \"const app = require('./index'); console.log('Loaded Zapier app:', app.version, 'searches:', Object.keys(app.searches), 'creates:', Object.keys(app.creates));\""
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT",
+  "author": "DailyOrderz <info@dailyorderz.com>",
+  "homepage": "https://console.dailyorderz.com/mcp/docs"
+}
